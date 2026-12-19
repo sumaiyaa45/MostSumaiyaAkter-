@@ -1,44 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <header>
-      <h1>My Portfolio</h1>
-      <div class="mlink">
-        <nav>
-          <a href="index.html"> Home</a>
-          <a href="skills.html"> Skills</a>
-        </nav>
-      </div>
-      <div>
-        <nav>
-          <a href="contact.html"> Contact</a>
-        </nav>
-      </div>
-    </header>
-    <table>
-      <tr>
-        <td>
-          <h2>About Me</h2>
-          <p>
-            I'm Sumaiya Akter, a dedicated Frontend Developer and a 4th-year CSE student with a
-            strong interest in building responsive and interactive web
-            applications. 
-          </p>
-        </td>
-        <td>
-          <img src="images/img.jpg" alt="picture" />
-        </td>
-      </tr>
-    </table>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sumaiya Akter — CSE student and developer building responsive, user-friendly web experiences." />
+  <title>Sumaiya Akter | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">SA<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-link" href="mailto:sumaiyaakter01631@gmail.com">Let's talk <span>↗</span></a>
+  </header>
 
-    <footer>
-      <p>My Website 2025</p>
-    </footer>
-  </body>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
+        <p class="intro">Hello, I'm</p>
+        <h1>Sumaiya<br><span>Akter.</span></h1>
+        <h2>Full-Stack Developer <span class="muted">·</span> CSE Student</h2>
+        <p class="hero-text">I enjoy building responsive, interactive web experiences and solving real-world problems through clean, thoughtful code.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="mailto:sumaiyaakter01631@gmail.com">Get in touch</a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/sumaiyaa45" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <span>·</span><a href="mailto:sumaiyaakter01631@gmail.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="portrait-frame"><img src="images/img.jpg" alt="Sumaiya Akter" /></div>
+        <div class="floating-card"><span class="card-mark">✳</span><div><strong>Curious mind.</strong><small>Continuous learner</small></div></div>
+        <div class="visual-caption">BAIUST · CSE</div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about <span>me.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I'm Sumaiya Akter, a dedicated developer and a 4th-year CSE student with a strong interest in building responsive and interactive web applications.</p>
+        <div class="about-detail"><p>My focus is on creating seamless user experiences with modern web technologies. I'm driven by a desire to solve real-world problems through clean and efficient code, while continuously learning and growing as a developer.</p><a class="text-link" href="https://github.com/sumaiyaa45" target="_blank" rel="noreferrer">More about my work on GitHub <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills & <span>tools.</span></h2><p class="section-note">Technologies and practices I use as I build my developer skills.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">⌘</div><h3>HTML</h3><p>Building structured, semantic, and accessible websites.</p></article>
+        <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">✳</div><h3>CSS</h3><p>Designing responsive layouts with modern styling techniques.</p></article>
+        <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Adding interactivity and dynamic behavior to web apps.</p></article>
+        <article class="skill-card"><span class="skill-number">04</span><div class="skill-icon">⌁</div><h3>Git & GitHub</h3><p>Version control and collaboration on development projects.</p></article>
+        <article class="skill-card"><span class="skill-number">05</span><div class="skill-icon">◎</div><h3>Responsive Design</h3><p>Creating layouts that work across desktop and mobile screens.</p></article>
+        <article class="skill-card"><span class="skill-number">06</span><div class="skill-icon">◇</div><h3>Problem Solving</h3><p>Debugging, collaboration, and thoughtful problem-solving.</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I've <span>built.</span></h2><p class="section-note">A selection of repositories from my GitHub. Open each repository to explore its code and project details.</p></div>
+      <div class="projects-grid">
+        <article class="project-card featured"><div class="project-top"><span>01 / WEB APP</span><span class="project-arrow">↗</span></div><div class="project-art food-art"><span>FOOD</span><b>EXPLORER</b><i>✳</i></div><h3>Food Explorer</h3><p>Discover meals from different countries using TheMealDB API, with search and a responsive interface.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span></div><a class="project-link" href="https://github.com/sumaiyaa45/Food_Explorer" target="_blank" rel="noreferrer">View repository ↗</a></article>
+        <article class="project-card"><div class="project-top"><span>02 / PROJECT</span><span class="project-arrow">↗</span></div><div class="project-art bondhu-art"><span>MON</span><b>BONDHU</b><i>♡</i></div><h3>MonBondhu Hackathon</h3><p>A hackathon project. Visit the repository to see the implementation and details.</p><div class="tag-list"><span>GitHub</span><span>Hackathon</span></div><a class="project-link" href="https://github.com/sumaiyaa45/MonBondhu-Hackerthon" target="_blank" rel="noreferrer">View repository ↗</a></article>
+        <article class="project-card"><div class="project-top"><span>03 / PLATFORM</span><span class="project-arrow">↗</span></div><div class="project-art shokti-art"><span>SHAKTI</span><b>BONDHU</b><i>✺</i></div><h3>ShoktiBondhu</h3><p>Volunteer management platform project. Explore the repository for its features and source code.</p><div class="tag-list"><span>Volunteer</span><span>Management</span></div><a class="project-link" href="https://github.com/sumaiyaa45/ShoktiBondhu-Volunteer-Management-Platform" target="_blank" rel="noreferrer">View repository ↗</a></article>
+        <article class="project-card"><div class="project-top"><span>04 / PROJECT</span><span class="project-arrow">↗</span></div><div class="project-art guide-art"><span>GUIDE</span><b>ME THERE</b><i>⌖</i></div><h3>GuideMeThere</h3><p>Explore this project repository to learn more about the idea and implementation.</p><div class="tag-list"><span>GitHub</span><span>Project</span></div><a class="project-link" href="https://github.com/sumaiyaa45/GuideMeThere" target="_blank" rel="noreferrer">View repository ↗</a></article>
+      </div>
+      <a class="all-projects" href="https://github.com/sumaiyaa45?tab=repositories" target="_blank" rel="noreferrer">See all repositories on GitHub <span>↗</span></a>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-inner">
+        <div><p class="eyebrow">04 / CONTACT</p><h2>Have a project<br>in <span>mind?</span></h2><p class="contact-copy">I'm excited to connect for opportunities, collaborations, or to discuss tech. Feel free to reach out.</p></div>
+        <div class="contact-card"><span class="contact-label">EMAIL ME AT</span><a class="email-link" href="mailto:sumaiyaakter01631@gmail.com">sumaiyaakter01631@gmail.com ↗</a><div class="contact-divider"></div><span class="contact-label">FIND ME ONLINE</span><a href="https://github.com/sumaiyaa45" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home">SA<span>.</span></a><p>Designed & built by Sumaiya Akter</p><p>© 2026 Sumaiya Akter</p></footer>
+</body>
 </html>
